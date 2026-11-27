@@ -20,7 +20,10 @@ export default defineConfig({
         '@fontsource/ibm-plex-mono/latin-400.css',
         './src/styles/deftech-starlight.css',
       ],
-      components: { Footer: './src/components/DeftechFooter.astro' },
+      components: {
+        Footer: './src/components/DeftechFooter.astro',
+        PageTitle: './src/components/CoursePageTitle.astro',
+      },
       description: 'A structured, hands-on course covering the foundations, architectures, training, alignment, evaluation and applications of generative AI.',
       logo: {
         src: './src/assets/hero.svg',
