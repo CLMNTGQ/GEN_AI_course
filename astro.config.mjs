@@ -13,6 +13,14 @@ export default defineConfig({
     }),
     starlight({
       title: 'Generative AI Course',
+      customCss: [
+        '@fontsource/inter/latin-400.css',
+        '@fontsource/inter/latin-600.css',
+        '@fontsource/inter/latin-700.css',
+        '@fontsource/ibm-plex-mono/latin-400.css',
+        './src/styles/deftech-starlight.css',
+      ],
+      components: { Footer: './src/components/DeftechFooter.astro' },
       description: 'A structured, hands-on course covering the foundations, architectures, training, alignment, evaluation and applications of generative AI.',
       logo: {
         src: './src/assets/hero.svg',
