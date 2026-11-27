@@ -25,10 +25,6 @@ export default defineConfig({
         PageTitle: './src/components/CoursePageTitle.astro',
       },
       description: 'A structured, hands-on course covering the foundations, architectures, training, alignment, evaluation and applications of generative AI.',
-      logo: {
-        src: './src/assets/hero.svg',
-        alt: 'Generative AI Course',
-      },
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/CLMNTGQ/GEN_AI_course' },
       ],
